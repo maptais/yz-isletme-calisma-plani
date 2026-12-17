@@ -27,7 +27,7 @@ Yapay zekâ araçları bu konularda hızlı içerik üretebilir. Ancak bağlam v
 ## Amaç
 
 - Gerçek ders materyallerine dayanan **5 prompt** tasarlamak ve bunları belirsiz ilk hâlinden (v1) yapılandırılmış hâline (v2) geliştirmek
-- Üretim ve denetim rollerini **iki farklı yapay zekâ aracına** vererek araçların güçlü ve zayıf yönlerini karşılaştırmak
+- Üretim ve denetim rollerini **iki farklı yapay zekâ aracına** vermek, ayrıca aynı promptu iki araçta da çalıştırarak güçlü ve zayıf yönlerini karşılaştırmak
 - Çıktıları kaynaklara ve tutarlılık kurallarına göre kontrol etmek, bulunan hataları açıkça kaydetmek
 - Yapay zekânın avantajlarını ve sınırlılıklarını eleştirel bir bakışla değerlendirmek
 
@@ -44,8 +44,8 @@ Diğer dört ders için ünite özeti veya deneme testi hazırlanmamıştır. Ay
 
 | Araç | Projedeki rolü | Çalıştığı kaynak |
 | --- | --- | --- |
-| **Claude Code** (Anthropic, Claude Opus 5.5) | Birincil üretim: v1 ve v2 promptlarının çalıştırılması, çıktı dosyalarının oluşturulması ve kaynakla ilk karşılaştırma | Yerel ders kitabı ve çıkmış soru PDF'leri |
-| **Gemini / Antigravity** (Google) | İkinci denetim: çıktılarda hesap, biçim ve tutarlılık kontrolü ile düzeltmeler | Yalnızca repodaki Markdown dosyaları |
+| **Claude Code** (Anthropic, Claude Opus 5.5) | Birincil üretim: v1 ve v2 promptlarının çalıştırılması, çıktı dosyalarının oluşturulması ve kaynakla ilk karşılaştırma; birebir aynı prompt deneyi | Üretimde yerel ders kitabı ve çıkmış soru PDF'leri; deneyde PDF yok |
+| **Gemini / Antigravity** (Google) | İkinci denetim: çıktılarda hesap, biçim ve tutarlılık kontrolü ile düzeltmeler; birebir aynı prompt deneyi | Denetimde yalnızca repodaki Markdown dosyaları; deneyde PDF yok |
 
 ## Çalışma Aşamaları (5 Prompt)
 
@@ -60,12 +60,12 @@ Diğer dört ders için ünite özeti veya deneme testi hazırlanmamıştır. Ay
 | Dosya / Klasör | Açıklama |
 | --- | --- |
 | [promptlar.md](./promptlar.md) | 5 aşamanın v1 ve v2 promptları, iyileştirme gerekçeleri ve çıktı özetleri |
-| [karsilastirma.md](./karsilastirma.md) | Claude Code ve Gemini / Antigravity karşılaştırması, denetim bulguları ve yapılan düzeltmeler |
+| [karsilastirma.md](./karsilastirma.md) | Claude Code ve Gemini / Antigravity karşılaştırması, birebir aynı prompt deneyi (Prompt 4 v2 uyarlaması), denetim bulguları ve yapılan düzeltmeler |
 | [sonuc.md](./sonuc.md) | Karşılaşılan sorunlar, avantajlar, sınırlılıklar ve etik değerlendirme |
 | [ciktilar/calisma-plani.md](./ciktilar/calisma-plani.md) | 5 ders için çalışma takvimi |
 | [ciktilar/unite-ozetleri-ve-kavramlar.md](./ciktilar/unite-ozetleri-ve-kavramlar.md) | İşletme İlkeleri konu öncelikleri, bölüm özetleri ve kavram tabloları |
 | [ciktilar/cozumlu-deneme-testi.md](./ciktilar/cozumlu-deneme-testi.md) | İşletme İlkeleri için 20 soruluk çözümlü özgün deneme testi |
-| [ekran-goruntuleri/](./ekran-goruntuleri/) | Projenin 5 çalışma aşamasına ait süreç ekran görüntüleri |
+| [ekran-goruntuleri/](./ekran-goruntuleri/) | Projenin 5 çalışma aşamasına ait süreç ekran görüntüleri ve birebir prompt deneyinin iki görseli |
 
 ## Süreç Ekran Görüntüleri
 

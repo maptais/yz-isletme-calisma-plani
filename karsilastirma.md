@@ -35,6 +35,62 @@ Buna karşın, tek bir modelin ürettiği kapsamlı çıktılarda dahi küçük 
 
 Öte yandan, bu aşamada Gemini (Antigravity) protokol gereği `kaynaklar/` klasöründeki PDF'leri açmadan yalnızca üretilmiş Markdown dosyalarını incelediği için, ders kitabının ham metnine dayalı birincil olgu teyidi Claude aşamasına ve öğrenci doğrulamasına dayanmaya devam etmektedir. Sonuç olarak, ders çalışma materyali üretiminde **Claude (Claude Code)** ile kaynak temelli ilk üretim yapıp **Gemini (Antigravity)** ile betik destekli ikinci kontrol yürütmek, tek araçlı iş akışına kıyasla belirgin biçimde daha güvenilir ve tutarlı nihai ürünler ortaya çıkarmaktadır.
 
+### Birebir Aynı Prompt Deneyi (Prompt 4 v2 Uyarlaması: Claude vs Gemini)
+
+Yukarıdaki puanlar iki aracın farklı rollerdeki (üretici ve denetçi) performansına dayanır. Bu deneyde ise iki araca **aynı görev** verildi: [promptlar.md](./promptlar.md) içindeki Prompt 4 (v2) metninin PDF'siz uyarlaması, 17.12.2026 tarihinde iki araçta da temiz bir sohbette birebir aynı metinle çalıştırıldı.
+
+| Koşul | Claude | Gemini |
+| --- | --- | --- |
+| Ortam ve ekranda görünen model | Claude Code · Opus 5.5 (High) | Antigravity · Gemini 4 Neon (High) |
+| Verilen kaynak | Yok (PDF eklenmedi) | Yok (PDF eklenmedi) |
+| Deneme sayısı | 1 | 1 |
+
+**Uyarlamada değişenler:** Tanımların kitaba ve sayfa numarasına dayandırılması şartı yerine "genel kabul görmüş işletme literatürüne dayandır, emin olmadığın detayda uydurma bilgi verme" kuralı kondu. "Kitaptaki tanım" alanı da "Akademik tanım" oldu. Altı kavram, 180 kelime sınırı, kurgusal işletme adı kuralı ve sondaki karşılaştırma tablosu korundu.
+
+#### Bulgular
+
+| Ölçüt | Claude | Gemini | Öne çıkan |
+| --- | --- | --- | --- |
+| **Kavramsal doğruluk** | Temel tanımlar ve hesaplar doğru (3.000 ÷ 30 = 100 tost; 6.000 ÷ 30 = 200). Başabaş formülünü açıkça yazdı. Carroll örneğinde ürün kusurunu söylemeyi "yasal zorunluluk olmasa da" diye sunması tartışmalı; ayıplı mal satıcıya hukuki sorumluluk doğurabilir. | Temel tanımlar ve hesap doğru (20.000 ÷ 50 = 400 tost). Katkı payını açıkladı ama formülü ayrıca yazmadı. Betimleyici teori örneği zayıf: kafe sahibinin memnuniyeti "gözlemlemesi", işletmenin paydaşlarına nasıl davrandığını anlatmıyor. | Claude (az farkla) |
+| **Örnek kalitesi** | Sayısal örnekler güçlü: kargo aracında paket başına gider 20 TL'den 5 TL'ye iniyor, Delphi'de tahmin aralığı 200–600'den 350–420'ye daralıyor. Ancak tost standı ve fırın örneklerinde **kurgusal işletme adı yok**. | Altı kavramın hepsinde **kurgusal ad kullandı** (Güneş Kafe, Defne Market, Mola Kantin, Bilgi Kırtasiye, Çınar–Lale–Meşe, Fırın Efe). Simit örneği toptan alım ile sabit gideri birlikte gösteriyor ama birim maliyeti hesaplamıyor. Delphi'de uzman yerine öğrenci temsilcisi seçmesi yöntemi zayıflatıyor. | Dengeli: somutlukta Claude, kurala uyumda Gemini |
+| **Benzetmenin sınırı** | Sınırı çoğunlukla kavramın kendisine bağladı: Carroll'un basamakları sırayla tamamlanmaz, Delphi'de uzlaşma doğruluk demek değildir, kargo örneği yalnızca mevcut aracın daha dolu kullanılmasını gösterir. | Çoğunlukla "küçük esnaf – büyük işletme" ölçek farkını yineledi. En güçlü sınırı başabaşta kurdu: çoklu ürün karması ve değişen maliyetler doğrusal varsayımı bozar. | Claude |
+| **180 kelime sınırı** | Altı kavramda da uydu (132–156 kelime). | Altı kavramda da uydu (127–148 kelime). | Eşit |
+| **Format uyumu** | Beş alan, 5 şık ve tablo eksiksiz. Şıklar ayrı satırlarda. Cevaplara istenmeden birer cümlelik gerekçe, sona da bir kaynak notu ekledi. | Beş alan, 5 şık ve tablo eksiksiz. Şablona daha sade uydu; ancak A şıkkı her soruda soru kökünün satırında kaldı. Cevaplar yalnızca harf. | Eşit |
+| **Türkçe akıcılık** | Kısa cümleler ve doğrudan hitapla kolay okunuyor. "200 paket taşırsa 5 TL düşer" ifadesi ise belirsiz; "5 TL'ye düşer" gibi de "5 TL azalır" gibi de okunabilir. | Daha resmî ve yoğun; tanımlar uzun cümlelere sıkışıyor. "Kartel, … kısıtlamaktır" gibi tanımlar yapıyı değil eylemi anlatıyor. "İşbirliği" yazımı TDK'ye göre "iş birliği" olmalı. | Claude (az farkla) |
+
+**Kelime sayıları** (kavram başlığı hariç, kontrol sorusu dâhil; betikle sayıldı):
+
+| Araç | Paydaş | Carroll | Başabaş | Delphi | Birleşmeler | Ölçek | Ortalama |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Claude | 133 | 132 | 150 | 148 | 135 | 156 | 142 |
+| Gemini | 140 | 127 | 148 | 145 | 144 | 145 | 142 |
+
+#### İki Araçta Ortak Eksik: Tröst Tanımı
+
+İki araç da tröstü, işletmelerin hukuki ve ekonomik bağımsızlıklarını yitirip tek yapıda birleşmesi olarak anlattı. Kitaba dayalı [ünite özetinde](./ciktilar/unite-ozetleri-ve-kavramlar.md) ise ayırt edici özellik farklıdır: üye işletmelerin hisseleri tröst hisseleriyle değiştirilir ve yönetimi tröst ele geçirir (s.147). İki araç aynı şeyi söylese bile yanıt ders kitabıyla örtüşmeyebilir. Claude, yanıtını kitapla karşılaştırmadığını ve sınavda kitaptaki ifadenin esas alınması gerektiğini belirtti. Gemini böyle bir uyarı vermedi.
+
+#### Değerlendirme
+
+Aynı promptla iki araç yapı ve uzunluk bakımından birbirine çok yakın yanıtlar üretti; bu, ayrıntılı promptun çıktıyı araçtan bağımsız olarak biçimlendirdiğini düşündürüyor. Claude benzetme sınırlarında ve sayısal örneklerde, Gemini kurgusal ad kuralına uyumda ve şablona sadelikte öne çıktı. Konuyu ilk kez öğrenen biri için Claude'un, kısa tekrar için Gemini'nin yanıtı daha kullanışlı görünüyor. İki yanıt da sınavdan önce kitapla karşılaştırılmalıdır.
+
+**Deneyin sınırları:**
+
+- Her araç bir kez ve tek promptla denendi. Sonuç, araçların genel başarısına ilişkin bir sıralama değildir.
+- Kaynak verilmediği için deney kaynak sadakatini ölçmez.
+- Bu karşılaştırmayı Claude Code yazdı, yani taraflardan biri aynı zamanda değerlendiricidir. Nitel yargılar bu gözle okunmalıdır.
+
+#### Ekran Görüntüleri
+
+Görseller promptu ve yanıtların ilk bölümlerini gösterir; karşılaştırma yanıtların tam metni üzerinden yapılmıştır.
+
+**Claude (Claude Code):**
+
+![Birebir aynı prompt deneyi: Prompt 4 v2 uyarlamasına Claude'un yanıtı](ekran-goruntuleri/karsilastirma-claude.png)
+
+**Gemini (Antigravity):**
+
+![Birebir aynı prompt deneyi: Prompt 4 v2 uyarlamasına Gemini'nin yanıtı](ekran-goruntuleri/karsilastirma-gemini.png)
+
 ## 3. Doğruluk Kontrolü ve Hata Tespiti
 
 Aşağıdaki tablo, Gemini (Antigravity) tarafından repodaki mevcut Markdown çıktıları üzerinde yürütülen somut denetim adımlarını ve sonuçlarını özetlemektedir.
