@@ -1,6 +1,6 @@
 # Kişiselleştirilmiş Ders Çalışma Planı
 
-> **Kaynak çıktı:** Prompt 1 v2, Claude (Opus 5.5, Claude Code ortamı, 17.12.2026). Gemini karşılaştırması tamamlandıktan sonra gerekirse güncellenecektir.
+> **Kaynak çıktı:** Prompt 1 v2, Claude (Opus 5.5, Claude Code ortamı, 17.12.2026). İkinci araç (Gemini / Antigravity) ile doğruluk ve tutarlılık denetimi tamamlanmıştır (bkz. [karsilastirma.md](../karsilastirma.md)).
 >
 > **Doğrulama:** 40 ünite adı ders kitaplarının ünite başlıklarıyla birebir karşılaştırıldı. Günlük süre, "günde en fazla 2 ders", "son 3 gün yalnızca tekrar ve çıkmış soru" ve "her ünite bir kez okunur, bir kez tekrar edilir" kuralları betikle tek tek kontrol edildi; hata bulunmadı.
 
@@ -213,4 +213,5 @@ Süreler yalnızca çalışma süresidir; oturumlar 25 dakikalık bloklardan olu
 ## 6. Doğrulama ve Düzeltme Notları
 
 - Genel Muhasebe I'e ayrılan ek süre (%39) prompttaki "yaklaşık %30" hedefinin üzerindedir. Bunun nedeni 30 sayfayı aşan iki ünitesi (Hesap, Stoklar) ve kayıt ağırlıklı alıştırma ihtiyacıdır. Süre fazla gelirse bir alıştırma bloğu (Ünite 7) tekrar bloğuna çevrilebilir.
-- Sınav tarihi bir varsayımdır. Tarih değişirse çıkmış soru günleri (15–22 Ocak) sınavdan önceki son 8 güne kaydırılmalıdır.
+- Sınav tarihi bir varsayımdır. Tarih değişirse yalnızca çıkmış soruya ayrılan günler (15–22 Ocak) sınavdan önceki son 8 güne, tekrar ve çıkmış sorunun birlikte yer aldığı karma günler (11–14 Ocak) ise bunun hemen öncesine kaydırılmalıdır.
+- **İkinci araç (Gemini / Antigravity) denetimi:** 36 günün tarih–gün eşleşmeleri, günlük süre sınırları (hafta içi 100 dk, hafta sonu 200 dk; toplam 4600 dk = 76.7 saat), 5 dersin saat/yüzde hesapları, 40 ünite adı ve 30+ sayfa okuma kuralı (75/50 dk), okuma–alıştırma–tekrar sırası ile 6 haftalık kontrol listesi denetlendi; hesap ve kural hatası bulunmadı. Yukarıdaki tarih kaydırma notundaki 11–14 Ocak / 15–22 Ocak ayrımı netleştirildi.

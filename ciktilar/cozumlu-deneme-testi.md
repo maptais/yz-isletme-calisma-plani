@@ -28,7 +28,7 @@ C) Tedarikçiler
 D) Rakipler  
 E) İş gücü piyasası
 
-**3.** Türkiye'deki düzenlemelere göre aşağıdaki işletme biçimlerinden hangisi şirket niteliği taşımaz?
+**3.** Türkiye'deki düzenlemelere göre aşağıdaki işletme biçimlerinden hangisi şirket niteliği **taşımaz**?
 
 A) Limited şirket  
 B) Kollektif şirket  
@@ -315,11 +315,12 @@ E) Üretim
 
 | Soru kökü türü | Sorular | Sayı |
 | --- | --- | --- |
-| Olumsuz ("değildir / almaz") | 2, 6, 7, 14, 15, 18 | 6 |
+| Olumsuz ("değildir / almaz / taşımaz") | 2, 3, 6, 7, 14, 15, 18 | 7 |
 | Boşluk doldurma | 1, 5, 11, 16, 19 | 5 |
-| Tanımdan kavrama | 3, 4, 8, 9, 10, 12, 13, 17, 20 | 9 |
+| Tanımdan kavrama | 4, 8, 9, 10, 12, 13, 17, 20 | 8 |
 
 ## Doğrulama ve Düzeltme Notları
 
 - **Değiştirilen çeldirici:** 7. sorunun ilk taslağındaki "rakiplerin reklam harcamaları" seçeneği çıkarıldı. Kitapta perakendeciler için "rakip işletmelere yakınlık" bir yer seçimi ölçütü olarak geçtiğinden (s.118) bu seçenek belirsizlik yaratıyordu. Yerine açıkça ilgisiz olan "ürün ambalajının tasarımı" kondu.
 - **Çıkmış sorularla örtüşme:** Çıkmış sınavlarda tekrar eden kalıplardan (satın alma aşamaları, korumalı nişler, teorik kapasite vb.) bilinçli olarak uzak durulmuştur. Bu konular için [unite-ozetleri-ve-kavramlar.md](./unite-ozetleri-ve-kavramlar.md) dosyasına bakılmalıdır.
+- **İkinci araç (Gemini / Antigravity) denetimi:** 20 sorunun tamamında cevap anahtarı, çözüm açıklamaları, şık harfleri, şık dağılımı (A–E dörder adet) ve bölüm/sayfa aralıkları tek tek kontrol edildi; cevap anahtarı–çözüm çelişkisi bulunmadı. 3. sorudaki olumsuz kök (**taşımaz**) diğer olumsuz sorularla uyumlu biçimde kalınlaştırıldı ve Dağılım Kontrolü tablosunda "Tanımdan kavrama" satırından "Olumsuz" satırına taşındı.

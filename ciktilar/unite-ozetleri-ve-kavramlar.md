@@ -102,7 +102,7 @@ Son 5 dönem sonu sınavında (2022 Güz – 2025-2026 Güz, toplam 100 soru) so
 | Kavram | Tanım (kendi cümlemle) | Sayfa | Çıkmış sınavda |
 | --- | --- | --- | --- |
 | Araçsal paydaş teorisi | Paydaş yönetiminin kârlılık, süreklilik ve büyümeyi artıracağını savunur; paydaş kavramını iktisat, davranış bilimleri ve ahlakla uyumlu kılar | s.94 | 2022 Güz |
-| Modern yaklaşım | Müşteriyi birinci derecede önemli ve gelirin kaynağı olarak görür; tüketicicilik, çevrecilik ve toplam kalite akımıyla şekillenmiştir | s.92 | 2023, 2025-2026 Güz |
+| Modern yaklaşım | Müşteriyi birinci derecede önemli ve gelirin kaynağı olarak görür; tüketicilik, çevrecilik ve toplam kalite akımıyla şekillenmiştir | s.92 | 2023, 2025-2026 Güz |
 | Klasik yaklaşım | Sosyal sorumluluğu büyük ölçüde ekonomik sorumluluk olarak gören yaklaşım | s.89, s.92 | 2023-2024 Güz |
 | Deontolojik yaklaşım | "Kural ya da neden" yaklaşımı olarak bilinen iş ahlakı kuramı | s.95 | 2024-2025 Güz |
 | Normatif paydaş teorisi | İşletmenin ahlaki ödevlerini öne çıkarır; yalnızca hissedarlara öncelik vermeyi ahlaki bulmaz | s.94 | — |
@@ -136,7 +136,7 @@ Son 5 dönem sonu sınavında (2022 Güz – 2025-2026 Güz, toplam 100 soru) so
 
 ## Bölüm 6 — İşletmelerin Büyümesi (s.136–159) · **Yüksek öncelik**
 
-**Özet** (ayrıntılı özet için [promptlar.md](../promptlar.md), Prompt 3 v2)
+**Özet** (prompt şablonu ve özet için bkz. [promptlar.md](../promptlar.md), Prompt 3 v2)
 
 - **Büyüklüğün ölçülmesi:** Aktif büyüklüğü, satış hasılatı ve pazar payı gibi ölçütler kullanılır. Alan yazında en yaygın ölçüt **çalışan sayısıdır** (s.137).
 - **Büyümenin beş evresi:** Kurulma → gelişme → resmî yapıya kavuşma → dinozorlaşma → gerileme. Dinozorlaşmada kurallar işletmeyi hantallaştırır. Gerileme ayrı bir aşama değil, krizlerin çözülememesinin sonucudur (s.138–139). "Gençleşme" bir evre değildir.
@@ -186,7 +186,7 @@ Son 5 dönem sonu sınavında (2022 Güz – 2025-2026 Güz, toplam 100 soru) so
 - **Sistem olarak işletme:** Girdi → süreç → çıktı döngüsüyle çalışır; geri bildirim ve kontrolle tamamlanır (s.191–192, s.210).
 - **Genel fonksiyon: yönetim.** Planlama, örgütleme, yöneltme (emir-komuta) ve denetimden oluşur (s.194, s.210).
 - **Temel fonksiyonlar:** Üretim, pazarlama ve finans. **Pazarlama, üretime yön veren ve onu tamamlayan fonksiyondur** (s.197–202, s.211).
-- **Yardımcı fonksiyonlar:** Finansman, insan kaynakları, muhasebe, halkla ilişkiler, Ar-Ge ve inovasyon (s.201–208).
+- **Yardımcı (destek) fonksiyonlar:** Finansman (temel fonksiyonlarla kesişen alan, s.201–202), insan kaynakları, muhasebe, halkla ilişkiler, Ar-Ge ve inovasyon (s.203–208).
 
 | Kavram | Tanım (kendi cümlemle) | Sayfa | Çıkmış sınavda |
 | --- | --- | --- | --- |
@@ -204,7 +204,7 @@ Son 5 dönem sonu sınavında (2022 Güz – 2025-2026 Güz, toplam 100 soru) so
 
 ## Zor Kavramlar: Günlük Hayattan Örnekler (Prompt 4)
 
-Ayrıntılı anlatım ve kontrol soruları için bkz. [promptlar.md](../promptlar.md), Prompt 4 v2. Kısa özet:
+Prompt şablonu ve v1–v2 özeti için bkz. [promptlar.md](../promptlar.md), Prompt 4 v2. Kavramların kısa özeti:
 
 | Kavram | Kitaptaki çekirdek fikir | Günlük örnek | Sayfa |
 | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ Ayrıntılı anlatım ve kontrol soruları için bkz. [promptlar.md](../promptla
 | Carroll piramidi | Ekonomik → yasal → ahlaki → gönüllü | Mahalle fırını: kâr et, ruhsat ve vergi, bayatı taze diye satma, askıda ekmek | s.88–89 |
 | Başabaş noktası | Sabit giderler ÷ (fiyat − birim değişken gider) | Kampüs büfesi kaç tost satınca kirayı çıkarır? | s.123–124 |
 | Delphi | Uzmanlara anonim ve tekrarlı soru sorarak uzlaşma aranır | Şenliğe kaç kişi gelir? Eski kulüp başkanlarına ayrı ayrı sormak | s.52, s.116 |
-| Kartel / Tröst / Konsorsiyum / Holding | Bağımsızlık derecesi ve amaç farkı | Esnaf fiyat anlaşması / ortak proje / ana şirket | s.146–147 |
+| Kartel / Tröst / Konsorsiyum / Holding | Bağımsızlık derecesi ve amaç farkı | Esnaf fiyat anlaşması / ortak proje / ana şirket | s.146–148 |
 | Ölçek ekonomileri | Üretim arttıkça birim başına sabit maliyet (bir noktaya kadar) düşer | Yurt mutfağında 10 yerine 100 kişilik çorba | s.140, s.150 |
 
 ## Karıştırılabilecek Kavramlar
@@ -232,4 +232,4 @@ Ayrıntılı anlatım ve kontrol soruları için bkz. [promptlar.md](../promptla
 
 - **Cevap anahtarları:** Çıkmış soru eşlemelerindeki doğru cevaplar PDF'lerdeki A kitapçığı cevap anahtarlarından alındı ve her biri kitaptaki ilgili sayfayla teyit edildi.
 - **Kitaptaki tutarsızlık:** Bölüm 3 özetindeki nicel/nitel parantez karışıklığı kitaptan kaynaklanmaktadır (s.79). Burada düzeltilmiş hâli verildi.
-- **Gemini çıktıları:** Henüz karşılaştırılmadı. Karşılaştırma sonrası bu dosya güncellenebilir.
+- **İkinci araç (Gemini / Antigravity) denetimi:** Bölüm 1–8 sayfa aralıklarının bitişikliği (s.2–216), öncelik etiketlerinin Prompt 2 eşik kuralıyla uyumu ve bölüm içi sayfa atıfları kontrol edildi. Bölüm 4'teki "tüketicicilik" yazım hatası "tüketicilik" olarak düzeltildi; Bölüm 8'de finans/finansman kavramının hem temel hem yardımcı fonksiyonlarda yinelenmesine açıklayıcı not eklendi; Zor Kavramlar tablosundaki Holding sayfa aralığı `s.146–147` yerine `s.146–148` olarak güncellendi ve `promptlar.md` çapraz atıfları netleştirildi (ayrıntılar için bkz. [karsilastirma.md](../karsilastirma.md)).

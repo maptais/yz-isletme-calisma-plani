@@ -10,7 +10,7 @@ Bu dosyada 5 çalışma aşamasının her biri için bir **İlk Prompt (v1)** ve
 2. **v1 ve v2**, adil bir karşılaştırma için **aynı araçta** çalıştırılır. Ayrıca **v2**, [karsilastirma.md](./karsilastirma.md) için hem **Claude** hem **Gemini** üzerinde çalıştırılır.
 3. v2 promptlarında `[KÖŞELİ PARANTEZ]` içindeki alanlar çalıştırmadan önce kişisel bilgilerle doldurulur.
 4. "Yüklenecek dosyalar" satırında belirtilen PDF'ler sohbete eklenir. Bu dosyalar **repoya eklenmez**.
-5. Ekran görüntüleri şu adlandırmayla [ekran-goruntuleri/](./ekran-goruntuleri/) klasörüne kaydedilir: `promptN-v1-arac.png`, `promptN-v2-claude.png`, `promptN-v2-gemini.png`
+5. Çalışmanın 5 gerçek aşamasına ait süreç ekran görüntüleri [ekran-goruntuleri/](./ekran-goruntuleri/) klasöründe `prompt1.png`–`prompt5.png` adlarıyla saklanır. Bu dosyadaki 5 promptun Claude Code ile üretim aşaması `prompt2.png`, Antigravity (Gemini) ile doğrulama denetimi ise `prompt3.png` görselinde belgelenmiştir.
 
 ## Ortak Bağlam (Materyal Analizinden)
 
@@ -90,11 +90,11 @@ KISITLAR:
 ### Çıktı ve v1–v2 Karşılaştırma Özeti
 
 - **v1 Özeti:** Ders, ünite ve sınav tarihi verilmediği için genel tavsiyelerden oluşan, uygulanabilirliği düşük bir şablon üretildi.
-- **v2 Özeti (Claude & Gemini):** Claude Opus 5.5, 5 ders ve 40 ünitenin tamamını süre sınırlarını aşmadan ve zor derslere ek alıştırma ekleyerek planladı. Doğrulanmış tam plan [ciktilar/calisma-plani.md](./ciktilar/calisma-plani.md) dosyasındadır. Gemini de tablo üretti ancak süre/kısıt tutarlılığında Claude daha başarılı oldu.
+- **v2 Özeti (Claude & Gemini):** Claude (Claude Code), 5 ders ve 40 ünitenin tamamını 36 günde (18.12.2026–22.01.2027, toplam 76.7 saat / 4600 dk) süre sınırlarını aşmadan ve zor derslere 6'şar alıştırma bloğu ekleyerek planladı. Gemini (Antigravity) ile yapılan bağımsız denetimde tüm tarih–gün eşleşmeleri, saat/yüzde hesapları ve kısıtlar doğrulandı; tarih kaydırma notundaki 11–14 Ocak / 15–22 Ocak ayrımı netleştirildi. Tam plan [ciktilar/calisma-plani.md](./ciktilar/calisma-plani.md) dosyasındadır.
 
 ### Ekran Görüntüsü
 
-![Prompt 1 çıktısı](ekran-goruntuleri/prompt1.png)
+Bu aşamanın çıktısı ([ciktilar/calisma-plani.md](./ciktilar/calisma-plani.md)), tüm 5 promptla birlikte Aşama 2 Claude Code üretim oturumunda oluşturulmuş ([prompt2.png](./ekran-goruntuleri/prompt2.png)) ve Aşama 3 Antigravity (Gemini) oturumunda doğrulanmıştır ([prompt3.png](./ekran-goruntuleri/prompt3.png)). *(Not: `prompt1.png` görseli Aşama 1 repo kurulumuna aittir; bkz. [README.md](./README.md#süreç-ekran-görüntüleri).)*
 
 ---
 
@@ -160,11 +160,13 @@ KISITLAR:
 ### Çıktı ve v1–v2 Karşılaştırma Özeti
 
 - **v1 Özeti:** Sayım yapılmadan genel başlıklar listelendi, hangi döneme ve kaç soruya dayandığı gösterilmedi.
-- **v2 Özeti (Claude & Gemini):** 5 dönemde toplam 100 soru analiz edildi; 1–4. bölümlerden dönem başına 1'er (toplam 5'er), 5–8. bölümlerden dönem başına 4'er (toplam 20'şer) soru geldiği doğrulandı. Özet tablo [ciktilar/unite-ozetleri-ve-kavramlar.md](./ciktilar/unite-ozetleri-ve-kavramlar.md) içinde yer alır.
+- **v2 Özeti (Claude & Gemini):** Claude (Claude Code), 5 dönemde toplam 100 soruyu analiz ederek 1–4. bölümlerden dönem başına 1'er (toplam 5'er, Düşük öncelik), 5–8. bölümlerden dönem başına 4'er (toplam 20'şer, Yüksek öncelik) soru geldiğini belirledi. Gemini (Antigravity) denetiminde öncelik etiketlerinin Prompt 2 eşik kuralıyla ve toplam 100 soru hesabıyla tam uyumlu olduğu teyit edildi. Özet tablo [ciktilar/unite-ozetleri-ve-kavramlar.md](./ciktilar/unite-ozetleri-ve-kavramlar.md) içindedir.
 
 ### Ekran Görüntüsü
 
-![Prompt 2 çıktısı](ekran-goruntuleri/prompt2.png)
+Aşağıdaki görsel, Prompt 1–5 tasarımının ve yerel PDF materyallerinden çıktı üretiminin gerçekleştirildiği Aşama 2 (Claude Code) oturumunu belgelemektedir:
+
+![Aşama 2: Yerel Materyal Analizi, 5 Prompt Tasarımı ve Çıktı Üretimi (Claude Code)](ekran-goruntuleri/prompt2.png)
 
 ---
 
@@ -217,7 +219,11 @@ KISITLAR:
 ### Çıktı ve v1–v2 Karşılaştırma Özeti
 
 - **v1 Özeti:** Kitapla bağlantısız, genel işletme bilgilerine dayalı kısa bir metin üretildi.
-- **v2 Özeti (Claude & Gemini):** Ders kitabının basılı sayfa numaralarına dayalı bölüm özetleri, kavram tabloları ve karıştırılan kavramlar oluşturuldu. Doğrulanmış nihai özetler [ciktilar/unite-ozetleri-ve-kavramlar.md](./ciktilar/unite-ozetleri-ve-kavramlar.md) dosyasındadır.
+- **v2 Özeti (Claude & Gemini):** Claude (Claude Code), İşletme İlkeleri kitabının 8 bölümü (`s.2–216`) için basılı sayfa numaralarına dayalı bölüm özetleri, kavram tabloları ve 8 çiftlik karıştırılan kavramlar tablosu üretti. Gemini (Antigravity) denetiminde bölüm sayfa aralıkları ve bölüm içi atıflar doğrulandı; Bölüm 4'teki yazım hatası ("tüketicicilik" → "tüketicilik") ve Bölüm 8'deki finans/finansman sınıflandırma kesişimi düzeltildi. Nihai özetler [ciktilar/unite-ozetleri-ve-kavramlar.md](./ciktilar/unite-ozetleri-ve-kavramlar.md) dosyasındadır.
+
+### Ekran Görüntüsü
+
+Üretim kanıtı: Aşama 2 — Claude Code ([prompt2.png](./ekran-goruntuleri/prompt2.png)) · Doğrulama kanıtı: Aşama 3 — Antigravity / Gemini ([prompt3.png](./ekran-goruntuleri/prompt3.png)).
 
 ---
 
@@ -278,7 +284,11 @@ Sonda "Kartel – Tröst – Konsorsiyum – Holding Karşılaştırması" başl
 ### Çıktı ve v1–v2 Karşılaştırma Özeti
 
 - **v1 Özeti:** Ders kitabında yer almayan rastgele genel işletme terimleri seçildi.
-- **v2 Özeti (Claude & Gemini):** Paydaş teorileri, Carroll piramidi, yapılabilirlik/başabaş, Delphi, kartel–tröst–konsorsiyum–holding ve ölçek ekonomileri günlük örnekler, benzetme sınırları ve kitap sayfa numaralarıyla açıklandı. Doğrulanmış içerik [ciktilar/unite-ozetleri-ve-kavramlar.md](./ciktilar/unite-ozetleri-ve-kavramlar.md) dosyasına işlenmiştir.
+- **v2 Özeti (Claude & Gemini):** Claude (Claude Code), paydaş teorileri, Carroll piramidi, yapılabilirlik/başabaş, Delphi, kartel–tröst–konsorsiyum–holding ve ölçek ekonomilerini günlük öğrenci örnekleri, benzetme sınırları ve kitap sayfa numaralarıyla açıkladı. Gemini (Antigravity) denetiminde Zor Kavramlar özet tablosundaki Holding sayfa aralığı `s.146–148` olarak tamamlandı ve çapraz atıf netleştirildi. Doğrulanmış özet [ciktilar/unite-ozetleri-ve-kavramlar.md](./ciktilar/unite-ozetleri-ve-kavramlar.md) dosyasındadır.
+
+### Ekran Görüntüsü
+
+Üretim kanıtı: Aşama 2 — Claude Code ([prompt2.png](./ekran-goruntuleri/prompt2.png)) · Doğrulama kanıtı: Aşama 3 — Antigravity / Gemini ([prompt3.png](./ekran-goruntuleri/prompt3.png)).
 
 ---
 
@@ -338,4 +348,10 @@ KISITLAR:
 ### Çıktı ve v1–v2 Karşılaştırma Özeti
 
 - **v1 Özeti:** Şık sayısı, ünite dağılımı ve çözümler standart AÖF sınav formatına uymadı.
-- **v2 Özeti (Claude & Gemini):** Gerçek sınav formatına uygun 20 soruluk, 5 şıklı (A–E), cevap anahtarlı ve sayfa teyitli özgün deneme testi üretildi. Doğrulanmış tam test [ciktilar/cozumlu-deneme-testi.md](./ciktilar/cozumlu-deneme-testi.md) dosyasındadır.
+- **v2 Özeti (Claude & Gemini):** Claude (Claude Code), gerçek sınav formatına ve 5 dönemlik bölüm dağılımına (B1–4: 1'er, B5–8: 4'er) uygun 20 soruluk, 5 şıklı (A–E, her şık 4 kez doğru), cevap anahtarlı ve sayfa teyitli özgün deneme testi üretti. Gemini (Antigravity) denetiminde 20 sorunun tamamında cevap anahtarı–çözüm–şık uyumu doğrulandı; 3. sorudaki olumsuz kök (`**taşımaz**`) vurgusu ve Dağılım Kontrolü sınıflandırması (7 olumsuz, 5 boşluk doldurma, 8 tanımdan kavrama) düzeltildi. Tam test [ciktilar/cozumlu-deneme-testi.md](./ciktilar/cozumlu-deneme-testi.md) dosyasındadır.
+
+### Ekran Görüntüsü
+
+Üretim kanıtı: Aşama 2 — Claude Code ([prompt2.png](./ekran-goruntuleri/prompt2.png)). Aşağıdaki görsel ise tüm çıktıların (deneme testi dâhil) bağımsız olarak denetlendiği Aşama 3 (Antigravity / Gemini) doğrulama oturumunu belgelemektedir:
+
+![Aşama 3: Çıktı Doğrulama Denetimi ve Araç Karşılaştırması (Antigravity / Gemini)](ekran-goruntuleri/prompt3.png)
