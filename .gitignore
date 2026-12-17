@@ -28,3 +28,24 @@ $RECYCLE.BIN/
 *.swp
 *.swo
 .Trash-*
+
+# Gizli anahtar, sertifika ve kimlik bilgisi dosyaları
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+credentials*.json
+client_secret*.json
+service-account*.json
+secrets.*
+*.secret
+.npmrc
+.pypirc
+
+# Editör / araç yerel ayarları (kişisel bilgi içerebilir)
+.vscode/
+.idea/
+.claude/settings.local.json
