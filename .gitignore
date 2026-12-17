@@ -1,0 +1,30 @@
+# Yerel ders kitapları ve soru PDF kaynakları
+kaynaklar/
+
+# Ortam değişkeni dosyaları
+.env
+.env.*
+!.env.example
+
+# Windows sistem ve Office geçici dosyaları
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+~$*
+
+# macOS sistem dosyaları
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux ve genel geçici dosyalar
+*~
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.Trash-*
